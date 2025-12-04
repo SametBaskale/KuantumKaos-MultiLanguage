@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\model\\kuantumnesnesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:model\\kuantumnesnesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\model\\veripaketi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:model\\veripaketi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\model\\antimadde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:model\\antimadde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\model\\kuantumcokusuexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:model\\kuantumcokusuexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\model\\karanlikmadde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:model\\karanlikmadde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\model\\ikritik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:model\\ikritik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|c:\\users\\samet\\source\\repos\\kuantumkaos\\kuantumkaos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AF950229-9CFD-4787-A776-D5ADD5C88D64}|KuantumKaos.csproj|solutionrelative:kuantumkaos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KuantumCokusuException.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\KuantumCokusuException.cs",
+              "RelativeDocumentMoniker": "model\\KuantumCokusuException.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\KuantumCokusuException.cs",
+              "RelativeToolTip": "model\\KuantumCokusuException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:03:48.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AntiMadde.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\AntiMadde.cs",
+              "RelativeDocumentMoniker": "model\\AntiMadde.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\AntiMadde.cs",
+              "RelativeToolTip": "model\\AntiMadde.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:03:33.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "KaranlikMadde.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\KaranlikMadde.cs",
+              "RelativeDocumentMoniker": "model\\KaranlikMadde.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\KaranlikMadde.cs",
+              "RelativeToolTip": "model\\KaranlikMadde.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:03:12.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VeriPaketi.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\VeriPaketi.cs",
+              "RelativeDocumentMoniker": "model\\VeriPaketi.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\VeriPaketi.cs",
+              "RelativeToolTip": "model\\VeriPaketi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:02:54.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IKritik.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\IKritik.cs",
+              "RelativeDocumentMoniker": "model\\IKritik.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\IKritik.cs",
+              "RelativeToolTip": "model\\IKritik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:02:34.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KuantumNesnesi.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\KuantumNesnesi.cs",
+              "RelativeDocumentMoniker": "model\\KuantumNesnesi.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\model\\KuantumNesnesi.cs",
+              "RelativeToolTip": "model\\KuantumNesnesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:01:42.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KuantumKaos.csproj",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\KuantumKaos.csproj",
+              "RelativeDocumentMoniker": "KuantumKaos.csproj",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\KuantumKaos.csproj",
+              "RelativeToolTip": "KuantumKaos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-28T10:59:32.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\samet\\source\\repos\\KuantumKaos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAgwFIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:58:49.232Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
